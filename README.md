@@ -63,8 +63,8 @@ Query Parameters:
 
 * city (Delhi, Mumbai, Chennai, Kolkata)
 * product (Petrol, Diesel)
-* from_date (optional, YYYY-MM-DD)
-* to_date (optional, YYYY-MM-DD)
+* from_date (YYYY-MM-DD)
+* to_date (YYYY-MM-DD)
 
 ---
 
